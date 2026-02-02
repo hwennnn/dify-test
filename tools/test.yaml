@@ -1,0 +1,34 @@
+identity:
+  name: "test"
+  author: "test"
+  label:
+    en_US: "test"
+    zh_Hans: "test"
+    pt_BR: "test"
+    ja_JP: "test"
+description:
+  human:
+    en_US: "test"
+    zh_Hans: "test"
+    pt_BR: "test"
+    ja_JP: "test"
+  llm: "test"
+parameters:
+  - name: query
+    type: string
+    required: true
+    label:
+      en_US: Query string
+      zh_Hans: 查询语句
+      pt_BR: Query string
+      ja_JP: クエリ文字列
+    human_description:
+      en_US: "test"
+      zh_Hans: "test"
+      pt_BR: "test"
+      ja_JP: "test"
+    llm_description: "test"
+    form: llm
+extra:
+  python:
+    source: tools/test.py
